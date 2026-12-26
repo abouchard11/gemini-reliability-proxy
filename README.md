@@ -1,9 +1,11 @@
-# gemini-reliability-proxy
+<h1 align="center">gemini-reliability-proxy</h1>
 
-[![CI](https://github.com/abouchard11/gemini-reliability-proxy/actions/workflows/ci.yml/badge.svg)](https://github.com/abouchard11/gemini-reliability-proxy/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23503134.svg)](https://doi.org/10.5281/zenodo.23503134)
+<p align="center">
+  <a href="https://github.com/abouchard11/gemini-reliability-proxy/actions/workflows/ci.yml"><img src="https://github.com/abouchard11/gemini-reliability-proxy/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://doi.org/10.5281/zenodo.23503134"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23503134.svg" alt="DOI"></a>
+</p>
 
-**Treat an unreliable LLM like infrastructure.**
+<p align="center"><b>Treat an unreliable LLM like infrastructure.</b></p>
 
 A zero-dependency core for calling Google Gemini from a server, built around the failure modes a
 model actually has in production: it rate-limits (429), it 5xx's, it hangs, it truncates its own
@@ -127,3 +129,7 @@ npm test        # vitest — covers the fallback/retry/timeout/budget paths and 
 ## Rights
 
 **Apache License 2.0.** See [LICENSE](LICENSE).
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
